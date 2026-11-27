@@ -38,7 +38,7 @@ Browse 2025 [course website](https://vllab.ee.ntu.edu.tw/dlcv.html) for more det
     - acc = 0.9940
 
       
-- [HW3 Spec](./DLCV%20Fall%202022%20-%20hw3_intro.pdf): [Report](./HW3/hw3_m11115013.pdf)
+- [HW3 Spec](./DLCV%20Fall%202022%20-%20hw3_intro.pdf): [Report](./dlcv-fall-2025-hw3-VincentTsai0601/hw3_m111115013.pdfpdf)
   - Zero-Shot inference with LLaVA ← CLIP L/14
     - Zero-shot with origin LLAVA
     - Accuracy: 0.6150 (615/1000)
