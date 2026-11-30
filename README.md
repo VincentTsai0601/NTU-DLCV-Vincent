@@ -54,7 +54,7 @@ Browse 2025 [course website](https://vllab.ee.ntu.edu.tw/dlcv.html) for more det
   - Strong baseline  - CIDEr of 0.90, CLIPScore of 0.71
   - Attention map visualization for image captioning
   -
-- [HW4 Spec](./DLCV%20Fall%202022%20-%20hw4_intro.pdf): [Report](./HW4/hw4_m11115013.pdf)
+- [HW4 Spec](./DLCV%20Fall%202022%20-%20hw4_intro.pdf): [Report](./dlcv-fall-2025-hw4-VincentTsai0601/hw4_m111115013.pdf)
   - 3D novel view synthesis ← DVGO (3D Gaussian Splatting)
     - PSNR: 40.1520
     - SSIM: 0.9886
