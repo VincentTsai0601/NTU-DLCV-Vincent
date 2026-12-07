@@ -24,7 +24,7 @@ Browse 2025 [course website](https://vllab.ee.ntu.edu.tw/dlcv.html) for more det
 
 ## Outline
 
-- [HW1 Spec](./DLCV%20Fall%202022%20-%20hw1_intro.pdf): [Report](./HW1/hw1_m11115013.pdf)
+- [HW1 Spec](./DLCV%20Fall%202022%20-%20hw1_intro.pdf): [Report](./dlcv-fall-2025-hw1-VincentTsai0601/hw1_m111115013.pdf)
 
   - Self-Supervised pretraining for image classification ← DINO v1 
     - Accuracy: 0.9360
