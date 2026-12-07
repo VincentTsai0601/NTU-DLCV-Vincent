@@ -31,7 +31,7 @@ Browse 2025 [course website](https://vllab.ee.ntu.edu.tw/dlcv.html) for more det
   - Image segmentation ← Pretrained SAM v1
     - mIoU: 0.7438
       
-- [HW2 Spec](./DLCV%20Fall%202022%20-%20hw2_intro.pdf): [Report](./HW2/hw2_m11115013.pdf)
+- [HW2 Spec](./DLCV%20Fall%202022%20-%20hw2_intro.pdf): [Report](./dlcv-fall-2025-hw2-VincentTsai0601/hw2_m11115013.pdf)
   - Digit generation with diffusion model ←  Classifier-Free on MNIST-M, SVHN 
     - MNIST-M acc = 1.0000 (correct/total = 250/250)
     - SVHN acc = 0.9880 (correct/total = 247/250)
